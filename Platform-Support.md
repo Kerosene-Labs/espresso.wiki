@@ -8,3 +8,5 @@ Rust supports Windows, macOS and Linux. There are plans to support all three pla
 | Windows (ARM64) | None           |
 | macOS (x86_64)  | None           |
 | macOS (ARM64)   | None           |
+
+*Note: macOS x86_64 and ARM64 support will probably come next, as that should just need cross-compilation with a different toolchain.*
